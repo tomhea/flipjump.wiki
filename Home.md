@@ -1,4 +1,4 @@
-## Welcome to the FlipJump wiki-redirection page!
+## Welcome to the [FlipJump](https://esolangs.org/wiki/FlipJump) wiki-redirection page!
 
 The very extensive and updated wiki can be found at [esolangs/FlipJump](https://esolangs.org/wiki/FlipJump).
 
