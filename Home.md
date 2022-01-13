@@ -1,5 +1,7 @@
 ## Welcome to the [FlipJump](https://esolangs.org/wiki/FlipJump) wiki-redirection page!
 
+Learn to write FlipJump programs on the [Learn Flipjump](https://github.com/tomhea/flip-jump/wiki/Learn-FlipJump) page.
+
 The very extensive and updated wiki can be found at [esolangs/FlipJump](https://esolangs.org/wiki/FlipJump).
 
 The wiki page contains everything you need to know about the language, thing you need to know to understand the language, standard library, and even to program in it.  
