@@ -455,3 +455,9 @@ reserve 3*w    // reserves 3*w 0-bits.
 ```
 
 Both ```segment``` and ```reserve``` must get w-aligned values.
+
+# Read More!
+
+Read more at the [esolangs page](https://esolangs.org/wiki/FlipJump).
+
+After you master it, you can get right into the implementations of the basic flipjump blocks - such as `bit.xor_exact`, `hex.xor_exact`, `hex.if`, `bit.add`, `hex.add`, `hex/bit pointers`. Jump right into the [STL](https://github.com/tomhea/flip-jump/tree/main/flipjump/stl) (STandard Library).
