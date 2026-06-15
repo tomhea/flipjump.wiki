@@ -1,8 +1,8 @@
 ## Welcome to the [FlipJump](https://esolangs.org/wiki/FlipJump) wiki-redirection page!
 
-Learn to write FlipJump programs on the [Learn Flipjump](https://github.com/tomhea/flip-jump/wiki/Learn-FlipJump) page.
+# Best documentation can be found on [FlipJump Docs](fjdocs.tomhe.app) and the [esolangs/FlipJump page](https://esolangs.org/wiki/FlipJump)
 
-The very extensive and updated wiki can be found at [esolangs/FlipJump](https://esolangs.org/wiki/FlipJump).
+Learn to write FlipJump programs on the [Learn Flipjump](https://github.com/tomhea/flip-jump/wiki/Learn-FlipJump) page.
 
 The wiki page contains everything you need to know about the language, thing you need to know to understand the language, standard library, and even to program in it.  
 The wiki contains some code examples with explanations.
